@@ -26,4 +26,5 @@
 [TG1-Especificacao.de.caso.de.uso.xlsx](https://github.com/user-attachments/files/16900449/TG1-Especificacao.de.caso.de.uso.xlsx)
 
 4.Diagrama de caso de uso:
-![image](https://github.com/user-attachments/assets/be5bdd9d-d721-4863-9b9e-d233feda9ca3)
+![image](https://github.com/user-attachments/assets/2dbf71e4-5be5-44d8-9fa4-a65cdee72d8f)
+
