@@ -6,22 +6,21 @@
    5. Critérios de qualidade: Facilidade em realizar o pedido, Interface intuitiva e simples.
 
 # Modelo de caso de uso
-1. Realizar pedido, acompanhar pedido, cancelar pedido, avaliar pedido, devolver pedido.
+1.Ator: Cliente-> Realizar pedido, acompanhar pedido, cancelar pedido, avaliar pedido, devolver pedido.
 2. 
 * Realizar Pedido:
    Um cliente entra no site, seleciona os itens desejados e os tamanhos. O sistema calcula o total dos itens e apresenta o total ao cliente. O cliente entra com os seus dados para efetuar o pagamento, que são validados, e em seguida, registrados pelo sistema. O sistema atualiza o estoque . O cliente recebe um recibo do sistema e o código de rastreio para a entrega do seu pedido.
 
 * Acompanhar Pedido: 
-   O Cliente acompanha o pedido pelo código de ratreio disponibilizado pelo sistema.
+   O Cliente entra no site, insere seus dados e o código de rastreio fornecido na etapa anterior e visualiza as etapas de entrega do produto. O sistema processa as informações do Cliente e retorna o Status do Pedido.
 
 * Cancelar Pedido: 
-  O Cliente pode cancelar o pedido desde que o mesmo não tenha sido enviado pelo Fabricante.
-
+  O Cliente entra no site, insere seus dados e o codigo de rastreio. Para cancelar o pedido o Cliente seleciona os pedidos que deseja cancelar, responde um questionario de como deseja seu reembolso e confirma o cancelamento. O sistema gera o reembolso, atualiza o pedido para o status cancelado e atualiza o estoque.
 * Avaliar Pedido: 
-  O Cliente avalia o pedido e os produtos individualmente de acordo com seu nível de satisfação pelo produto.
+  O Cliente entra no site, insere seus dados, entra na aba de meus pedidos e avalia o pedido e os produtos individualmente de acordo com seu nível de satisfação pelo produto. O sistema atualiza as avaliações dos produtos para melhor reputação de cada produto.
 
 * Devolver Pedido:
-  O Cliente tem a opção caso o produto venha danificado, errado, não sirva ou não goste do produto.
+  O Cliente ntra no site, insere seus dados, entra na aba de meus pedidos e seleciona o produto que deseja devolver. O sistema gera um questionário da justificativa da devolução, como deseja devolver o produto, se deseja reembolso ou apenas a troca do produto. O sistema processa a devolução e age de acordo com a solicitação do Cliente e por fim atualiza o estoque.
 
 3.Descrição completa do caso de uso Realizar Pedido:
 [TG1-Especificacao.de.caso.de.uso.xlsx](https://github.com/user-attachments/files/16900449/TG1-Especificacao.de.caso.de.uso.xlsx)
