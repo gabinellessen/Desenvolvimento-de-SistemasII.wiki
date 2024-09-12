@@ -7,3 +7,9 @@
 3. Descreva como a modelagem foi realizada. Por exemplo, quais partes foram definidas usando padrões de análise e quais modificações foram realizadas; quais partes foram descritas tendo como base os casos de uso, etc.;
 
 Modelagem de dominio realizada com base nos exemplos dados em sala e com base no caso de uso do projeto
+
+
+
+
+![image](https://github.com/user-attachments/assets/160c7e98-5441-490a-bfd9-3ab43bbddf49)
+![image](https://github.com/user-attachments/assets/160c7e98-5441-490a-bfd9-3ab43bbddf49)
