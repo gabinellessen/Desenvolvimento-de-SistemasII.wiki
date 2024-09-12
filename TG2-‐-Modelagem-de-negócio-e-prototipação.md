@@ -16,5 +16,7 @@ Prototipação:
 3. Façam essa atividade utilizando a ferramenta Figma;
 4. Na Wiki do projeto apresentem imagens das telas e descrevam quais seus principais elementos e os seus objetivos. Vocês podem enviar o link interativo do protótipo.
 
+https://www.figma.com/design/LljbfULGbQ0yxIwaiepS3B/Untitled?node-id=0-1&t=nyq1Kj4v6YhuYnez-1
+
 ![image](https://github.com/user-attachments/assets/160c7e98-5441-490a-bfd9-3ab43bbddf49)
 
