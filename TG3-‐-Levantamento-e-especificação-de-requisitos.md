@@ -9,7 +9,8 @@ Um Pedido pode conter 1 ou mais Itens. O sistema deve permitir editar os itens d
 Um Pedido é composto por apenas 1 Pagamento. O sistema deve gerar um pagamento de acordo com o Pedido.
 
 Um Produto é fabricado por 1 Fabricante. O Sistema deve permitir o Cliente ver o Fabricante do Produto.
-[especificacao_complementar (2).pdf](https://github.com/user-attachments/files/17068814/especificacao_complementar.2.pdf)
+
+[Especificação Suplementar.pdf](https://github.com/user-attachments/files/17091614/Especificacao.Suplementar.pdf)
 
 
 
