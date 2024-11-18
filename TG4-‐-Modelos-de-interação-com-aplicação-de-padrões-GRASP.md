@@ -1,17 +1,23 @@
 ![image](https://github.com/user-attachments/assets/12df7e23-4178-4c9c-b9a0-cb02fbde2b4a)
 # Explicação do Diagrama e Aplicação dos Padrões GRASP
 
-1. **Information Expert (Especialista em Informação):**
-   - *Carrinho* fornece os itens e o subtotal para exibição ao usuário.
-   - *Produto* verifica a disponibilidade em estoque para cada item.
-   - *Pedido* é responsável por armazenar os detalhes do pedido e confirmar ao usuário após a finalização.
+Padrões GRASP Aplicados:
+Creator:
 
-2. **Creator (Criador):**
-   - O *Sistema de Vendas* cria o *Pedido* após a confirmação do pagamento.
-   - O *Usuário* inicialmente cria o *Carrinho* ao selecionar produtos, mas aqui só interage para finalizar a compra.
+Motivo: O "Controlador" é responsável por criar instâncias de interação com o "Sistema de Estoque", "Sistema de Pagamento" e "Sistema de Entrega" porque possui os dados necessários do pedido para realizar essas operações.
+Controller:
 
-3. **Controller (Controlador):**
-   - O *Sistema de Vendas* coordena o fluxo de validação, pagamento, e criação do pedido, separando a lógica de domínio do fluxo de navegação.
+Aplicação: O "Controlador" centraliza a lógica do caso de uso "Realizar Pedido".
+Motivo: Garante baixo acoplamento e maior coesão, evitando que a "Interface" lide diretamente com múltiplos subsistemas.
+Information Expert:
 
-4. **High Cohesion (Alta Coesão) e Low Coupling (Baixo Acoplamento):**
-   - Cada objeto se concentra em sua responsabilidade específica (carrinho para itens e subtotal, produto para estoque, e pedido para confirmação final), resultando em um design modular e de fácil manutenção.
+Aplicação: Cada subsistema (estoque, pagamento, entrega) é responsável por suas operações específicas.
+Motivo: Atribuir responsabilidades com base no conhecimento necessário, como atualizar o estoque ou processar pagamentos.
+Low Coupling:
+
+Aplicação: A interação entre "Interface", "Controlador", e subsistemas é bem definida.
+Motivo: Minimiza dependências, facilitando manutenção e escalabilidade.
+High Cohesion:
+
+Aplicação: Cada subsistema realiza apenas tarefas relacionadas à sua funcionalidade principal.
+Motivo: Evita sobrecarga em um único componente, mantendo a clareza na divisão de responsabilidades.
