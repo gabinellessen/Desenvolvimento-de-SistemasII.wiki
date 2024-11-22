@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/12df7e23-4178-4c9c-b9a0-cb02fbde2b4a)
+![image](https://github.com/user-attachments/assets/828bfc4d-34ba-43b4-a063-35488030cd77)
 # Explicação do Diagrama e Aplicação dos Padrões GRASP
 
 Padrões GRASP Aplicados:
