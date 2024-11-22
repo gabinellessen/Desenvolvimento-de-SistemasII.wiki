@@ -1,48 +1,43 @@
 ![image](https://github.com/user-attachments/assets/a9a3a254-8925-4376-9fa9-5abb7cded76b)
 
+**Interface do Usuário ↔ Carrinho de Compras:**
+O usuário interage diretamente com o carrinho para adicionar, remover e revisar itens antes de finalizar a compra. O carrinho reflete as escolhas do usuário.
 
-Com base na análise do diagrama fornecido, vou descrever os motivos para as conexões entre os componentes principais:
+**Carrinho de Compras ↔ Sistema de Pagamento:**
+Após a finalização do pedido no carrinho, os dados de pagamento são enviados ao sistema de pagamento para processamento da transação.
 
-Motivos das Conexões Entre os Componentes
-Interface do Usuário ↔ Carrinho de Compras:
+**Interface do Usuário ↔ Sistema de Pagamento:**
+A interface exibe ao usuário o status do pagamento, permitindo que ele forneça dados financeiros e receba a confirmação.
 
-Motivo: O usuário interage diretamente com o carrinho para adicionar, remover e revisar itens antes de finalizar a compra. O carrinho reflete as escolhas do usuário.
-Carrinho de Compras ↔ Sistema de Pagamento:
+**Sistema de Pagamento ↔ Relatórios e Análise:**
+O sistema de pagamento envia dados financeiros (como valores de transações e status) para análises e geração de relatórios administrativos.
 
-Motivo: Após a finalização do pedido no carrinho, os dados de pagamento são enviados ao sistema de pagamento para processamento da transação.
-Interface do Usuário ↔ Sistema de Pagamento:
+**Serviço de Notificações ↔ Carrinho de Compras:**
+O serviço de notificações informa ao usuário mudanças no status do carrinho, como itens prestes a sair do estoque ou promoções relacionadas.
 
-Motivo: A interface exibe ao usuário o status do pagamento, permitindo que ele forneça dados financeiros e receba a confirmação.
-Sistema de Pagamento ↔ Relatórios e Análise:
+**Serviço de Notificações ↔ Sistema de Pagamento:**
+Após o pagamento ser concluído, o serviço de notificações comunica o status ao usuário, como confirmações de pagamento ou falhas na transação.
 
-Motivo: O sistema de pagamento envia dados financeiros (como valores de transações e status) para análises e geração de relatórios administrativos.
-Serviço de Notificações ↔ Carrinho de Compras:
+**Serviço de Notificações ↔ Relatórios e Análise:**
+O serviço de notificações contribui com dados sobre engajamento e eficiência das notificações, utilizados para análises administrativas.
 
-Motivo: O serviço de notificações informa ao usuário mudanças no status do carrinho, como itens prestes a sair do estoque ou promoções relacionadas.
-Serviço de Notificações ↔ Sistema de Pagamento:
+**Sistema de Recomendação ↔ Catálogo de Produtos:**
+O sistema de recomendação utiliza os dados do catálogo para sugerir produtos relevantes ao usuário, com base no histórico de navegação e compras.
 
-Motivo: Após o pagamento ser concluído, o serviço de notificações comunica o status ao usuário, como confirmações de pagamento ou falhas na transação.
-Serviço de Notificações ↔ Relatórios e Análise:
+**Catálogo de Produtos ↔ Controle de Estoque:**
+O catálogo de produtos é sincronizado com o controle de estoque para refletir a disponibilidade em tempo real.
 
-Motivo: O serviço de notificações contribui com dados sobre engajamento e eficiência das notificações, utilizados para análises administrativas.
-Sistema de Recomendação ↔ Catálogo de Produtos:
+**Controle de Estoque ↔ Relatórios e Análise:**
+O controle de estoque fornece dados essenciais para relatórios, como tendências de produtos e níveis de reposição.
 
-Motivo: O sistema de recomendação utiliza os dados do catálogo para sugerir produtos relevantes ao usuário, com base no histórico de navegação e compras.
-Catálogo de Produtos ↔ Controle de Estoque:
+**Administração ↔ Relatórios e Análise:**
+A administração consulta os relatórios para tomada de decisões estratégicas, como campanhas e políticas de estoque.
 
-Motivo: O catálogo de produtos é sincronizado com o controle de estoque para refletir a disponibilidade em tempo real.
-Controle de Estoque ↔ Relatórios e Análise:
+**Administração ↔ Gestão de Usuários:**
+A administração gerencia permissões, perfis e informações de usuários para garantir o funcionamento do sistema.
 
-Motivo: O controle de estoque fornece dados essenciais para relatórios, como tendências de produtos e níveis de reposição.
-Administração ↔ Relatórios e Análise:
+**Interface do Usuário ↔ Sistema de Recomendação:**
+A interface exibe ao usuário recomendações personalizadas, que são geradas pelo sistema de recomendação.
 
-Motivo: A administração consulta os relatórios para tomada de decisões estratégicas, como campanhas e políticas de estoque.
-Administração ↔ Gestão de Usuários:
-
-Motivo: A administração gerencia permissões, perfis e informações de usuários para garantir o funcionamento do sistema.
-Interface do Usuário ↔ Sistema de Recomendação:
-
-Motivo: A interface exibe ao usuário recomendações personalizadas, que são geradas pelo sistema de recomendação.
-Gestão de Usuários ↔ Interface do Usuário:
-
-Motivo: A gestão de usuários valida credenciais e personaliza a experiência do usuário na interface.
+**Gestão de Usuários ↔ Interface do Usuário:**
+A gestão de usuários valida credenciais e personaliza a experiência do usuário na interface.
