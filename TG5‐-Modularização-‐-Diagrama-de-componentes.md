@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/a9a3a254-8925-4376-9fa9-5abb7cded76b)
+![diagrama_componentes_site_vendas](https://github.com/user-attachments/assets/f5ae282e-228f-4f2d-97fd-d5244cb65107)
 
 **Interface do Usuário ↔ Carrinho de Compras:**
 O usuário interage diretamente com o carrinho para adicionar, remover e revisar itens antes de finalizar a compra. O carrinho reflete as escolhas do usuário.
